@@ -8,20 +8,11 @@ redirect_from:
   - /about.html
 ---
 
-About Me
-======
+# About Me
 
-I am a Postdoctoral Associate at George Washington University (GWU), working closely with the NSF Institute for Trustworthy AI in Law & Society (TRAILS)
+Applied AI and Machine Learning Engineer with a PhD in Computer Engineering from Boston University. Previously, I worked at George Washington University
 
-Research
-======
-
-My research lies on the cusp of applied AI/machine learning, cybersafety and computational social science, where I aim at understanding, detecting, and combating online harms using a data-driven approach. My research process involves identifying pertinent issues within cyberspace and developing tools to mitigate the malicious behavior.
-
-My work has been published in top-tier venues in security and web measurement, including IEEE S&P, ICWSM and WebSci. My research has been supported by the National Science Foundation (NSF).
-
-Publications {#publications}
-======
+# Publications 
 
 **Enabling Contextual Soft Moderation on Social Media through Contrastive Textual Deviation**\
 *P. Paudel, M. H. Saeed, R. Auger, C. Wells and G. Stringhini*\
@@ -55,16 +46,8 @@ Publications {#publications}
 *R. Tahir, F. Ahmed, H. Saeed, S. Ali, F. Zaffar and C. Wilson*\
 **IEEE/ACM International Conference on Advances in Social Networks Analysis and Mining [(ASONAM 2019)](https://ieeexplore.ieee.org/document/9073060), 2019**
 
-Service
-======
-**Reviewer:** CSCW (2024), Journal of Information Technology & Politics (2024), Crime Science Journal (2024), EPJ Data Science (2024), TKDE (2025), ICWSM (2025)
-
-**Program Committee Service:** EuroS&P Workshop on Attackers and Cyber-Crime Operations (2024, 2025), USENIX AEC (2024, 2025)
-
-Teaching
-======
-
-Courses TA'ed at Boston University:
-
-<span style="color: grey;">Spring 2021 EC 327</span> Software Engineering\
-<span style="color: grey;">Fall 2020 EC 327</span> Software Engineering
+# Interest Areas
+- Applied AI
+- Machine Learning
+- Large Language Models
+- Natural Language Processing
